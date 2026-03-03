@@ -1,0 +1,32 @@
+{
+  "name": "rps-game",
+  "version": "0.1.0",
+  "description": "Rock Paper Scissors – confidential on-chain game using Inco Lightning on Solana",
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.31.0",
+    "@inco/solana-sdk": "^0.0.2",
+    "@noble/ed25519": "^2.3.0",
+    "@solana/web3.js": "^1.98.0",
+    "axios": "^1.8.4",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/bn.js": "^5.1.6",
+    "@types/chai": "^5.2.1",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^22.13.10",
+    "chai": "^5.2.0",
+    "dotenv": "^16.4.7",
+    "mocha": "^11.1.0",
+    "ts-mocha": "^11.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  },
+  "scripts": {
+    "build": "anchor build",
+    "test": "anchor test",
+    "test:rps": "ts-mocha -p ./tsconfig.json -t 1000000 tests/rock-paper-scissors.ts"
+  }
+}
